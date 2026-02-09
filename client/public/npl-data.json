@@ -1,0 +1,455 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Equatorial Guinea",
+        "npl_percentage": 55.08,
+        "region": "Sub-Saharan Africa",
+        "category": "Critical",
+        "year": 2021,
+        "description": "Highest NPL rate globally. Severe banking sector stress due to oil price volatility and economic mismanagement. Critical financial instability threatens economic development."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [10.2679, 1.6753]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Venezuela",
+        "npl_percentage": 48.5,
+        "region": "South America",
+        "category": "Critical",
+        "year": 2021,
+        "description": "Economic crisis and hyperinflation have devastated the banking sector. Massive loan defaults reflect broader economic collapse and political instability."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-66.5897, 6.4238]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Argentina",
+        "npl_percentage": 38.2,
+        "region": "South America",
+        "category": "Critical",
+        "year": 2021,
+        "description": "Persistent economic volatility and currency crises have created high loan default rates. Banking sector instability reflects broader macroeconomic challenges."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-63.6167, -38.4161]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nigeria",
+        "npl_percentage": 12.8,
+        "region": "Sub-Saharan Africa",
+        "category": "High",
+        "year": 2021,
+        "description": "Significant NPL concentration reflects oil dependency and economic diversification challenges. Banking sector stress impacts financial inclusion in Africa's largest economy."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.6753, 9.0820]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kenya",
+        "npl_percentage": 14.2,
+        "region": "Sub-Saharan Africa",
+        "category": "High",
+        "year": 2021,
+        "description": "High NPL rates indicate financial sector vulnerability. Limited credit access restricts economic opportunities for vulnerable populations in East Africa."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [37.9083, -0.0236]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ghana",
+        "npl_percentage": 10.3,
+        "region": "Sub-Saharan Africa",
+        "category": "High",
+        "year": 2021,
+        "description": "Moderate-high NPL rates reflect regional economic challenges. Banking sector stress impacts financial inclusion and economic growth in West Africa."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.3476, 7.3697]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "India",
+        "npl_percentage": 6.8,
+        "region": "South Asia",
+        "category": "Moderate-High",
+        "year": 2021,
+        "description": "Moderate NPL rates in Asia's largest economy reflect rapid growth with financial sector challenges. Banking sector health impacts development in South Asia."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [78.9629, 20.5937]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Brazil",
+        "npl_percentage": 3.5,
+        "region": "South America",
+        "category": "Moderate",
+        "year": 2021,
+        "description": "Moderate NPL rates in Latin America's largest economy. Banking sector relatively stable despite economic volatility, supporting financial inclusion."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-51.9253, -14.2350]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mexico",
+        "npl_percentage": 2.1,
+        "region": "North America",
+        "category": "Moderate",
+        "year": 2021,
+        "description": "Relatively low NPL rates indicate banking sector stability. Strong financial infrastructure supports economic development in North America."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-102.5528, 23.6345]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "China",
+        "npl_percentage": 1.8,
+        "region": "East Asia",
+        "category": "Moderate",
+        "year": 2021,
+        "description": "Low NPL rates reflect government-directed banking system. Strong financial sector supports rapid economic growth in East Asia."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [104.1954, 35.8617]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Thailand",
+        "npl_percentage": 2.9,
+        "region": "Southeast Asia",
+        "category": "Moderate",
+        "year": 2021,
+        "description": "Moderate NPL rates in Southeast Asia. Banking sector supports regional economic development with manageable financial stress."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [100.9925, 15.8700]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "South Africa",
+        "npl_percentage": 3.2,
+        "region": "Sub-Saharan Africa",
+        "category": "Moderate",
+        "year": 2021,
+        "description": "Moderate NPL rates in Africa's most developed economy. Banking sector relatively stable, supporting regional financial leadership."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [22.9375, -30.5595]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Russia",
+        "npl_percentage": 4.1,
+        "region": "Eastern Europe",
+        "category": "Moderate",
+        "year": 2021,
+        "description": "Moderate NPL rates reflect economic sanctions and volatility. Banking sector manages financial stress amid geopolitical challenges."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [105.3188, 61.5240]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "United States",
+        "npl_percentage": 0.6,
+        "region": "North America",
+        "category": "Low",
+        "year": 2021,
+        "description": "Very low NPL rates indicate stable financial system. Strong banking sector supports economic growth and financial inclusion in developed economy."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.7129, 37.0902]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Canada",
+        "npl_percentage": 0.5,
+        "region": "North America",
+        "category": "Low",
+        "year": 2021,
+        "description": "Extremely low NPL rates reflect stable financial system. Strong banking regulation and oversight support economic development."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-106.3468, 56.1304]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Germany",
+        "npl_percentage": 1.1,
+        "region": "Europe",
+        "category": "Low",
+        "year": 2021,
+        "description": "Low NPL rates in Europe's largest economy. Strong banking sector and financial regulation support economic stability."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [10.4515, 51.1657]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "France",
+        "npl_percentage": 1.3,
+        "region": "Europe",
+        "category": "Low",
+        "year": 2021,
+        "description": "Low NPL rates reflect stable financial system. Strong European banking framework supports economic growth and financial inclusion."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [2.2137, 46.2276]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "United Kingdom",
+        "npl_percentage": 0.8,
+        "region": "Europe",
+        "category": "Low",
+        "year": 2021,
+        "description": "Very low NPL rates indicate robust financial system. Strong banking regulation and oversight support economic development."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-3.4360, 55.3781]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Japan",
+        "npl_percentage": 0.9,
+        "region": "East Asia",
+        "category": "Low",
+        "year": 2021,
+        "description": "Very low NPL rates in developed Asian economy. Stable financial system supports economic growth despite demographic challenges."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [138.2529, 36.2048]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "South Korea",
+        "npl_percentage": 0.7,
+        "region": "East Asia",
+        "category": "Low",
+        "year": 2021,
+        "description": "Very low NPL rates reflect strong financial system. Advanced banking sector supports rapid economic development in East Asia."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.0780, 37.5665]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Switzerland",
+        "npl_percentage": 0.4,
+        "region": "Europe",
+        "category": "Low",
+        "year": 2021,
+        "description": "Extremely low NPL rates in world's most stable financial system. Strong banking regulation and oversight support global financial leadership."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.2275, 46.8182]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Australia",
+        "npl_percentage": 0.5,
+        "region": "Oceania",
+        "category": "Low",
+        "year": 2021,
+        "description": "Extremely low NPL rates in developed Pacific economy. Strong banking system supports economic development and financial inclusion."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [133.7751, -25.2744]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "New Zealand",
+        "npl_percentage": 0.3,
+        "region": "Oceania",
+        "category": "Low",
+        "year": 2021,
+        "description": "Extremely low NPL rates reflect stable financial system. Strong banking regulation supports economic growth and development."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.8860, -40.9006]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Singapore",
+        "npl_percentage": 1.2,
+        "region": "Southeast Asia",
+        "category": "Low",
+        "year": 2021,
+        "description": "Low NPL rates in regional financial hub. Strong banking system supports economic development and financial leadership in Southeast Asia."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [103.8198, 1.3521]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Indonesia",
+        "npl_percentage": 2.4,
+        "region": "Southeast Asia",
+        "category": "Moderate",
+        "year": 2021,
+        "description": "Moderate NPL rates in Southeast Asia's largest economy. Banking sector supports rapid economic growth with manageable financial stress."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [113.9213, -0.7893]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Philippines",
+        "npl_percentage": 3.1,
+        "region": "Southeast Asia",
+        "category": "Moderate",
+        "year": 2021,
+        "description": "Moderate NPL rates in fast-growing Southeast Asian economy. Banking sector supports development with manageable financial challenges."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [121.7740, 12.8797]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pakistan",
+        "npl_percentage": 5.2,
+        "region": "South Asia",
+        "category": "Moderate-High",
+        "year": 2021,
+        "description": "Moderate-high NPL rates reflect economic challenges in South Asia. Banking sector stress impacts financial inclusion and development."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [69.3451, 30.3753]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bangladesh",
+        "npl_percentage": 4.7,
+        "region": "South Asia",
+        "category": "Moderate-High",
+        "year": 2021,
+        "description": "Moderate NPL rates in fast-growing South Asian economy. Banking sector supports development despite financial sector challenges."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [90.3563, 23.6850]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Egypt",
+        "npl_percentage": 7.1,
+        "region": "North Africa",
+        "category": "Moderate-High",
+        "year": 2021,
+        "description": "Moderate-high NPL rates in North Africa's largest economy. Banking sector reflects economic challenges and political instability."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [30.8025, 26.8206]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Turkey",
+        "npl_percentage": 3.4,
+        "region": "Middle East",
+        "category": "Moderate",
+        "year": 2021,
+        "description": "Moderate NPL rates in regional economy. Banking sector manages financial stress amid currency volatility and geopolitical challenges."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [35.2433, 38.9637]
+      }
+    }
+  ]
+}
